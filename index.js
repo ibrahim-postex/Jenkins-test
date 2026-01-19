@@ -1,7 +1,7 @@
 const http = require('http')
 
 const server = http.createServer((req, res) => {
-  res.end("Hello from inside Docker!")
+  res.write("Hello from inside Docker!")
   res.end("Hello to Jenkins!")
 })
 
